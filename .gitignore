@@ -1,0 +1,91 @@
+# ===== 密钥与环境变量（最重要）=====
+# 真实密钥绝不入库。提交 .env.example 即可。
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.yaml
+secrets.yml
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# uv
+uv.lock.bak
+
+# ===== Java / Maven / Gradle =====
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.next/
+.cache/
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 日志与临时文件 =====
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# ===== 数据与模型产物（大文件不入库）=====
+data/raw/
+data/*.db
+*.sqlite
+*.sqlite3
+models/
+checkpoints/
+*.gguf
+*.safetensors
+*.onnx
+
+# ===== 本地配置 =====
+local.yaml
+local.yml
+*.local.json

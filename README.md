@@ -69,3 +69,5 @@ git add .
 git commit -m "描述改动"
 git push
 ```
+
+永远相信美好的事情即将发生！
